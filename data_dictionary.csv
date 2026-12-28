@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+entry_id,ENTRY-0001,Synthetic identifier; preserve as text
+date,2026-01-01,ISO date/time
+account,Sales,Account; fictional practice value
+debit,100,Debit; fictional practice value
+credit,0,Credit; fictional practice value
+reference,JE-0001,Reference; fictional practice value

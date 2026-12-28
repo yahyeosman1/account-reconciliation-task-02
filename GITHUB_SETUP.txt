@@ -1,0 +1,11 @@
+Suggested GitHub repository name:
+account-reconciliation-task-02
+
+Suggested description:
+Account reconciliation project for a simulated accounting internship task. Includes Python, Excel, validation tests and a reconciliation report.
+
+Suggested topics:
+accounting, finance, account-reconciliation, python, pandas, excel, data-validation, internship, portfolio
+
+Suggested visibility:
+Public only if you are comfortable sharing the synthetic practice files and your work.

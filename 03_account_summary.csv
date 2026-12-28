@@ -1,0 +1,5 @@
+account,entry_count,debit_total,credit_total,net_debit_less_credit
+Cash,43,9350,4600,4750
+Expense,37,4550,7600,-3050
+Receivables,42,6300,8700,-2400
+Sales,38,5800,5100,700

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,ACCEPT - all checks pass and all references reconcile,ACCEPT - 160 rows; debits and credits balance; 80/80 references reconcile,PASS,"Evidence: 160 records; debit total 26,000; credit total 26,000; difference 0; 80 reconciled references; 0 unreconciled; no missing cells; no duplicate entry IDs."
+T02,Missing or empty input,REJECT - empty dataset must not be processed as a valid reconciliation,REJECT - test dataset contains 0 records,PASS,Evidence: validation check len(data) == 0 returned True for an empty copy of the supplied dataset.
+T03,Constraint violation (negative debit),REJECT - debit and credit amounts must be non-negative,REJECT - negative debit detected in test copy,PASS,Evidence: test copy changed first row debit from 100 to -1; validation rule (debit < 0).any() returned True. Original input was not changed.
